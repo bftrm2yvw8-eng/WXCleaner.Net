@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>WxCleanerNet</AssemblyName>
+    <RootNamespace>WxCleanerNet</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>WxCleaner Team</Authors>
+    <Description>微信重复文件清理工具 - .NET WinForm 版本</Description>
+  </PropertyGroup>
+
+</Project>
