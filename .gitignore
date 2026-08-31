@@ -1,5 +1,23 @@
-node_modules/
+```
+# Build artifacts
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.userprefs
+
+# Dependencies
+packages/
+
+# Logs
+*.log
+
+# User-specific files
+.vs/
+*.user
+*.suo
+```node_modules/
 .next/
 dist/
 build/
-*.log
